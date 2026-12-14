@@ -23,7 +23,7 @@ public class GifChatMod implements ClientModInitializer {
             Minecraft mc = Minecraft.getInstance();
             mc.execute(() -> {
                 GifHud.show(url.get(), name);
-                mc.gui.getChat().addMessage(Component.literal("<" + name + "> sent a GIF"));
+                ChatUtil.say(Component.literal("<" + name + "> sent a GIF"));
             });
             return false;
         });

@@ -28,8 +28,7 @@ public final class GifCommands {
                 .executes(c -> { pending = new GifScreen(null, true); return 1; })
                 .then(ClientCommands.argument("url", StringArgumentType.greedyString()).executes(c -> {
                     String url = StringArgumentType.getString(c, "url");
-                    GifSender.sendChecked(url, s -> Minecraft.getInstance().execute(() ->
-                        Minecraft.getInstance().gui.getChat().addMessage(net.minecraft.network.chat.Component.literal("[GIF] " + s))), () -> {});
+                    GifSender.sendChecked(url, s -> ChatUtil.say(net.minecraft.network.chat.Component.literal("[GIF] " + s)), () -> {});
                     return 1; })));
             dispatcher.register(ClientCommands.literal("gifsend").then(
                 ClientCommands.argument("url", StringArgumentType.greedyString()).executes(c -> {
