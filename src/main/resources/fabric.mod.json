@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "gifchat",
+  "version": "${version}",
+  "name": "GIF Chat",
+  "description": "Send and see animated GIFs in chat. Client-side only: works on any server.",
+  "authors": [
+    "You"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.gifchat.GifChatMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/gifchat/icon.png"
+}
